@@ -1,0 +1,16 @@
+@charset "UTF-8";
+@use "./theme";
+
+// Components
+@use "components/passwordInput";
+@use "components/dashboardLayout";
+@use "components/navigationList";
+@use "components/themeSwitch";
+
+// Pages
+@use "pages/auth";
+
+body {
+  background-color: var(--app-bg);
+  color: var(--app-text-primary);
+}

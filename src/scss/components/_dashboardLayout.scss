@@ -1,0 +1,50 @@
+.dashboard-layout {
+  background-color: var(--app-sidebar);
+
+  .toggle-btn {
+    background-color: transparent;
+    border: none;
+
+    i {
+      color: var(--app-top-nav-text);
+      font-size: 2em;
+    }
+  }
+}
+
+
+.sidebar {
+  --bs-offcanvas-width: 65vw;
+
+  .header {
+    border-bottom: 1px solid var(--app-border);
+  }
+
+  .body {
+    padding: 0;
+
+    .footer {
+      border-top: 1px solid var(--app-border);
+      padding: 1rem;
+
+      span {
+        font-size: 0.8em;
+        margin-right: 4px;
+      }
+
+      .switch-wrap {
+        span {
+          font-weight: 500;
+          font-size: 0.9em;
+          margin-right: 0.5rem;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 767.99px) {
+  .sidebar {
+    --bs-offcanvas-width: 20vw;
+  }
+}

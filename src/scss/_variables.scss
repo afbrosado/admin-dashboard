@@ -1,0 +1,29 @@
+$theme-light: (
+        background: #F9FAFB,
+        surface: #FFFFFF,
+        sidebar: #111827,
+        primary: #6366F1,
+        border: #E5E7EB,
+        text-primary: #111827,
+        text-secondary: #6B7280,
+        login-background: #F9F9F9,
+        theme-switch-background: #1E293B,
+) !default;
+
+$theme-dark: (
+        background: #0F172A,
+        surface: #1E293B,
+        sidebar: #020617,
+        primary: #6366F1,
+        border: #334155,
+        text-primary: #F1F5F9,
+        text-secondary: #94A3B8,
+        login-background: #242A3A,
+        theme-switch-background: #211f1f,
+) !default;
+
+$success-color: #10B981 !default;
+$warning-color: #F59E0B !default;
+$error-color: #EF4444 !default;
+
+$top-nav-text: #F1F5F9 !default;

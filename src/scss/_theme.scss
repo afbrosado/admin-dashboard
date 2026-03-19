@@ -1,0 +1,42 @@
+@use "sass:map";
+@use "./variables" as vars;
+
+@mixin emit-css-vars($theme-map) {
+  --app-bg: #{map.get($theme-map, background)};
+  --app-surface: #{map.get($theme-map, surface)};
+  --app-sidebar: #{map.get($theme-map, sidebar)};
+  --app-primary: #{map.get($theme-map, primary)};
+  --app-border: #{map.get($theme-map, border)};
+  --app-text-primary: #{map.get($theme-map, text-primary)};
+  --app-text-secondary: #{map.get($theme-map, text-secondary)};
+  --app-login-background: #{map.get($theme-map, login-background)};
+  --app-theme-switch-background: #{map.get($theme-map, theme-switch-background)};
+
+  --app-success: #{vars.$success-color};
+  --app-warning: #{vars.$warning-color};
+  --app-error: #{vars.$error-color};
+
+  --app-top-nav-text: #{vars.$top-nav-text};
+
+}
+
+:root,
+[data-bs-theme="light"] {
+  @include emit-css-vars(vars.$theme-light)
+}
+
+[data-bs-theme="dark"] {
+  @include emit-css-vars(vars.$theme-dark);
+}
+
+.btn {
+  background-color: var(--app-primary);
+  border-color: var(--app-primary);
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.text-btn {
+  color: var(--app-primary) !important;
+  cursor: pointer;
+}

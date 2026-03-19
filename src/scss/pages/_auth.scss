@@ -1,0 +1,70 @@
+.auth-page {
+  p {
+    font-size: 0.9em;
+    color: var(--app-text-secondary);
+  }
+
+  .auth-card {
+    width: 60%;
+    background-color: var(--app-surface);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem 2rem;
+
+    .header {
+      border-bottom: 1px solid var(--app-border);
+      padding-bottom: 1rem;
+
+      h3 {
+        margin: 0;
+        font-size: 1.4em;
+        font-weight: bold;
+      }
+    }
+
+    .content {
+      padding-top: 1rem;
+
+      .left {
+        padding-top: 1rem;
+        background-color: var(--app-login-background);
+
+        h1 {
+          font-size: 1.85em;
+        }
+
+        h1:last-of-type {
+          font-weight: bold;
+          color: var(--app-primary);
+        }
+      }
+
+      .right {
+        padding-top: 1rem;
+
+        h2 {
+          font-size: 1.4em;
+          font-weight: bold;
+        }
+
+        .form-label {
+          margin-bottom: 0.25rem;
+          font-weight: 600;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .auth-card {
+      width: 100%;
+      background-color: transparent;
+      box-shadow: none;
+    }
+
+    .footer {
+      position: absolute;
+      bottom: 1rem;
+      left: 2rem;
+    }
+  }
+}
